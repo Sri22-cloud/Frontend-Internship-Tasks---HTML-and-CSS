@@ -1,0 +1,29 @@
+body{
+    background-image: url(images/watch.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin:150px 200px;
+
+
+}
+.hero{
+    text-align: center;
+    color:black;
+}
+
+.box{
+
+    background-color:rgb(250, 202, 11);
+    align-content: center;
+    height:200px;
+    width:400px;
+    justify-self: center;
+
+}
+
+.box1{
+    font-size: 20px;
+    padding:10px;
+    text-align: center;
+    font-weight: bold;
+}
