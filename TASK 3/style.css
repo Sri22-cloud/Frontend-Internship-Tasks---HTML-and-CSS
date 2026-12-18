@@ -1,0 +1,54 @@
+*{
+    margin:5px;
+    align-items: center;
+}
+
+.container{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: lightskyblue;
+    padding-left: 30px;
+}
+
+#card{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    background-color:rgb(54, 83, 88);
+}
+
+.flex-box{
+    padding: 5px;
+    background-color:rgb(62, 190, 233);
+    width:500px;
+    height:300px;
+    text-align:center;
+    margin: 50px 50px;
+    font-weight: bold;
+}
+
+.flex-box img{
+    border-radius: 5px;
+    object-position: center;
+    border:2px solid black;
+
+}
+
+.flex-box:hover{
+    color:rgb(138, 43, 226);
+}
+
+.box{
+    background-color:rgb(194, 248, 230);
+    align-content: center;
+    height:200px;
+    width:400px;
+    justify-self: center;
+}
+
+.box1{
+    font-size: 20px;
+    padding:10px;
+    text-align: center;
+    font-weight: bold;
+}
