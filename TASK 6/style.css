@@ -1,0 +1,71 @@
+
+.desc{
+    background: linear-gradient(to right, #387dff 0% 80%,#f7faff 80% 100%);
+}
+
+.f1{
+    font-size: 22px;
+    font-weight:600;
+}
+
+
+.bgd{
+    background-image: url('images/CTA-section-bg.jpg');
+    background-repeat:no-repeat;
+    background-position:center left;
+
+    height:375.3px;
+    width:100%
+}
+
+.bgc{
+    background:transparent;
+    background:linear-gradient(to left,#387DFF 50%,#387DFF21 100%,transparent);
+    height:375.3px;
+}
+
+.c:hover{
+    fill:#f7faff;
+}
+
+a{
+    text-decoration: none;
+}
+
+.frm input:hover{
+    box-shadow:#387DFF 2px;
+}
+
+.txt {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.btn ,h6{
+    font-family: "Inter", sans-serif;
+
+}
+
+.txt2 {
+    font-family: "Ubuntu", sans-serif;
+}
+
+.interfnt ,h2{
+   font-family: "Inter", sans-serif;
+   font-weight: 600;
+   font-style: semibold;
+}
+
+.txt1{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+@media(max-width:640px){
+    .hid{
+    display:none;
+}
+}
